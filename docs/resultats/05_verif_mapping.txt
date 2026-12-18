@@ -1,0 +1,16 @@
+Actor              200 lignes
+Address            603 lignes
+Category            16 lignes
+City               600 lignes
+Country            109 lignes
+Customer           599 lignes
+Film              1001 lignes
+FilmActor         5462 lignes
+FilmCategory      1000 lignes
+FilmText          1001 lignes
+Inventory         4581 lignes
+Language             6 lignes
+Payment          16044 lignes
+Rental           16044 lignes
+Staff                2 lignes
+Store                2 lignes

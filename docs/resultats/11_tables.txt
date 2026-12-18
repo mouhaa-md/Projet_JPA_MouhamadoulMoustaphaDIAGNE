@@ -1,0 +1,25 @@
++--------------+----------------+
+| nom_schema   | nom_table      |
++--------------+----------------+
+| catalogue    | acteur         |
+| catalogue    | categorie      |
+| catalogue    | film           |
+| catalogue    | film_acteur    |
+| catalogue    | film_categorie |
+| catalogue    | langue         |
+| clientele    | client         |
+| exploitation | exemplaire     |
+| exploitation | ligne_vente    |
+| exploitation | location       |
+| exploitation | paiement       |
+| exploitation | tarif          |
+| exploitation | transfert      |
+| exploitation | vente          |
+| referentiel  | adresse        |
+| referentiel  | pays           |
+| referentiel  | ville          |
+| reseau       | affectation    |
+| reseau       | boutique       |
+| reseau       | employe        |
+| reseau       | utilisateur    |
++--------------+----------------+

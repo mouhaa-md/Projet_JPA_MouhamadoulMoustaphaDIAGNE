@@ -1,0 +1,10 @@
++-------------------------------------------+-----------+
+| controle                                  | orphelins |
++-------------------------------------------+-----------+
+| rental sans inventory                     |         0 |
+| rental sans customer                      |         0 |
+| payment sans customer                     |         0 |
+| payment sans rental (rental_id renseigne) |         0 |
+| inventory sans film                       |         0 |
+| customer sans address                     |         0 |
++-------------------------------------------+-----------+

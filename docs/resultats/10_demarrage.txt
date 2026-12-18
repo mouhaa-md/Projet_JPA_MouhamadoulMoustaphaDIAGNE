@@ -1,0 +1,7 @@
+2026-12-18T19:54:24.372Z  INFO 3208 --- s.e.b.GestionBoutiquesApplication        : Starting GestionBoutiquesApplication v1.0-SNAPSHOT using Java 21.0.13
+2026-12-18T19:54:31.043Z  INFO 3208 --- com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-18T19:54:31.752Z  INFO 3208 --- com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Connexion ouverte
+2026-12-18T19:54:31.760Z  INFO 3208 --- com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-18T19:54:38.676Z  INFO 3208 --- j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T19:54:41.554Z  INFO 3208 --- o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8099 (http) with context path '/'
+2026-12-18T19:54:41.581Z  INFO 3208 --- s.e.b.GestionBoutiquesApplication        : Started GestionBoutiquesApplication in 18.514 seconds (process running for 20.043)

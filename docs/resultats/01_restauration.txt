@@ -1,0 +1,20 @@
++---------------------+--------+
+| nom_table           | lignes |
++---------------------+--------+
+| client.country      |    109 |
+| client.city         |    600 |
+| client.address      |    603 |
+| client.customer     |    599 |
+| boutique.store      |      2 |
+| boutique.staff      |      2 |
+| boutique.rental     |  16044 |
+| boutique.payment    |  16044 |
+| stock.language      |      6 |
+| stock.category      |     16 |
+| stock.actor         |    200 |
+| stock.film          |   1000 |
+| stock.film_actor    |   5462 |
+| stock.film_category |   1000 |
+| stock.film_text     |   1000 |
+| stock.inventory     |   4581 |
++---------------------+--------+
